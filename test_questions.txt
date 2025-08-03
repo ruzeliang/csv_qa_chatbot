@@ -1,0 +1,35 @@
+General Insights
+
+What was the total revenue generated across all sales?
+
+Which product had the highest total revenue?
+
+By Salesperson
+
+How much revenue did Alice generate?
+
+Who sold the most units of Widget A?
+
+By Region
+
+What was the total revenue in the South region?
+
+Which region had the highest revenue?
+
+Time-based
+
+What were the total sales in the first week of January?
+
+What is the average number of units sold per day?
+
+Comparative
+
+Compare the performance of Bob and Charlie.
+
+Did Widget B perform better than Widget C in terms of revenue?
+
+Advanced
+
+What is the average unit price per product?
+
+Which salesperson had the highest average revenue per transaction?

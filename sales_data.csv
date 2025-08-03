@@ -1,0 +1,11 @@
+Date,Region,Salesperson,Product,Units Sold,Unit Price,Total Revenue
+2025-01-01,North,Alice,Widget A,10,25,250
+2025-01-02,South,Bob,Widget B,5,40,200
+2025-01-03,East,Charlie,Widget C,8,30,240
+2025-01-04,West,Diana,Widget A,12,25,300
+2025-01-05,North,Alice,Widget B,6,40,240
+2025-01-06,South,Bob,Widget C,10,30,300
+2025-01-07,East,Charlie,Widget A,15,25,375
+2025-01-08,West,Diana,Widget B,7,40,280
+2025-01-09,North,Alice,Widget C,9,30,270
+2025-01-10,South,Bob,Widget A,11,25,275
